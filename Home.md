@@ -6,4 +6,9 @@
 
 1. Open your browser.
 2. Go to the Eshopbox homepage or click on the following link: [Eshopbox Homepage](https://auth.auperator.co/auth/signup]
-3. Fill in all the required details.
+3. Create your account by filling in all the required details.
+
+
+
+4. Select the number of orders or items to ship in a month.
+5. 
