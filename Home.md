@@ -10,6 +10,7 @@
 
 ![Login Page](https://github.com/Rajeevkumar09/Eshopbox/blob/main/LOGIN.JPG)
 
+5. Check your E-mail for your 6-digit code and fill in the 
 4. Select the number of orders or items to ship in a month.
 5. Select the platform to sell your product online based on your requirements.
 
