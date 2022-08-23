@@ -17,3 +17,12 @@
 
 6. Select the category of your product.
 
+![Category Of Product](https://github.com/Rajeevkumar09/Eshopbox/blob/main/CATEGORY.JPG)
+
+7. Select your preferred location to store your inventory. You can choose multiple locations.
+
+## Result
+
+That's it! You've successfully signed up for the Eshopbox workspace. 
+
+
