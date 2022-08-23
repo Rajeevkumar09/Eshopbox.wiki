@@ -11,5 +11,9 @@
 ![Login Page](https://github.com/Rajeevkumar09/Eshopbox/blob/main/LOGIN.JPG)
 
 4. Select the number of orders or items to ship in a month.
-5. Choose the platform to sell your product online.
+5. Select the platform to sell your product online based on your requirements.
+
+![](https://github.com/Rajeevkumar09/Eshopbox/blob/main/SELL.JPG)
+
+6. Select the category of your product.
 
