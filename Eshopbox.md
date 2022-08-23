@@ -1,8 +1,8 @@
-# Eshopbox
+
 
  Eshopbox is an e-commerce accelerator platform built for brand sale acceleration, ultra-fast fulfilment, and customer delight.
 
-## How to sign up for Eshopbox workspace
+## How to sign up for Eshopbox workspace?
 
 1. Open your browser.
 2. Go to the Eshopbox homepage or click on the following link: [Eshopbox Homepage](https://auth.auperator.co/auth/signup]
