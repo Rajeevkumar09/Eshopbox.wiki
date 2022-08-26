@@ -14,7 +14,7 @@
 
 ![](https://github.com/Rajeevkumar09/Eshopbox/blob/main/code.JPG)
 
-4. Select the number of orders to ship in a month.
+4. Select the number of items to ship in a month.
 
 ![](https://github.com/Rajeevkumar09/Eshopbox/blob/main/QUESTIONS.JPG)
 
