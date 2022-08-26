@@ -10,8 +10,14 @@
 
 ![Login Page](https://github.com/Rajeevkumar09/Eshopbox/blob/main/LOGIN.JPG)
 
-5. Enter the 6-digit code. [Note: Check the mail for a 6-digit code]
+5. Enter the 6-digit code.
+
+![](https://github.com/Rajeevkumar09/Eshopbox/blob/main/code.JPG)
+
 4. Select the number of orders to ship in a month.
+
+![](https://github.com/Rajeevkumar09/Eshopbox/blob/main/QUESTIONS.JPG)
+
 5. Select the platform to sell your product online.
 
 ![](https://github.com/Rajeevkumar09/Eshopbox/blob/main/SELL.JPG)
@@ -20,10 +26,14 @@
 
 ![Category Of Product](https://github.com/Rajeevkumar09/Eshopbox/blob/main/CATEGORY.JPG)
 
-7. Select your location to store inventory. [Note: You can choose multiple locations].
+7. Select the location to store inventory. [Note: You can choose multiple locations].
+
+![](https://github.com/Rajeevkumar09/Eshopbox/blob/main/PLACE.JPG)
 
 ## Result
 
 That's it! You've successfully signed up for the Eshopbox workspace. 
+
+![](https://github.com/Rajeevkumar09/Eshopbox/blob/main/SHARED.JPG)
 
 
